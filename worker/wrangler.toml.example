@@ -1,0 +1,14 @@
+name = "studyforge-proxy"
+main = "index.js"
+compatibility_date = "2026-01-01"
+
+[vars]
+# Lock this to your deployed static frontend origin in production, e.g.:
+# ALLOWED_ORIGIN = "https://studyforge.pages.dev"
+ALLOWED_ORIGIN = "*"
+OPENROUTER_MODEL = "openrouter/auto"
+SITE_URL = "https://studyforge.pages.dev"
+
+# Never put OPENROUTER_API_KEY in this file.
+# Set it securely with:
+#   npx wrangler secret put OPENROUTER_API_KEY
